@@ -1,5 +1,5 @@
 # PolyGraph
-_description of brainnet_
+_description of PolyGraph_
 
 ## Who may be interested in using PolyGraph?
 _text_
