@@ -6,5 +6,5 @@
 
 Connectome Generation Pipeline
 
-Atrophy Analysis Pipeline
+[Atrophy Analysis Pipelines](https://github.com/travisbthomp/mbmgroup-refs/wiki/Atrophy-Analysis-Pipeline-Homepage)
 
