@@ -8,7 +8,7 @@ This resource acts as a point of documentation for: (a) the software that we dev
 ## What is documented here?
 [BrainNet Software](https://github.com/travisbthomp/mbmgroup-refs/wiki/BrainNet-Software---Home): _more information about BrainNet_
 
-PolyGraph Software: _more information about PolyGraph_
+[PolyGraph Software](https://github.com/travisbthomp/mbmgroup-refs/wiki/PolyGraph-Software---Home): _more information about PolyGraph_
 
 A pipeline for connectome graph generation: _more pipeline description_
 
