@@ -1,5 +1,5 @@
 ## Who are we
-We are the Oxford Mathematical Brain-Modelling group (OxMBM).  We are located primarily within the Mathematical Institute at Oxford University in Oxford UK.  The group is lead by Prof. Alain Goriely (_differential equations and dynamical systems_, _mechanics_, _mathematical biology_) and Prof. Heather Harrington (_applied algebra_, _topological data analysis_, _systems biology_).
+We are the Oxford Mathematical Brain-Modelling group (OxMBM).  We are located primarily within the Mathematical Institute at Oxford University in Oxford UK.  The group is lead by [Prof. Alain Goriely](http://goriely.com/) (_differential equations and dynamical systems_, _mechanics_, _mathematical biology_) and [Prof. Heather Harrington](https://www.maths.ox.ac.uk/people/heather.harrington) (_applied algebra_, _topological data analysis_, _systems biology_).
 ## What is this repository?
 The OxMBM group develops theoretical mathematical models in addition to open source research software.  Our software acts as a point of concept development and research collaboration with the wider computational biology community.  We also utilise an array of open source research software packages within our group.  
 
