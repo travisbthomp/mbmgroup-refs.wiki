@@ -10,6 +10,6 @@ This resource acts as a point of documentation for: (a) the software that we dev
 
 [PolyGraph Software](https://github.com/travisbthomp/mbmgroup-refs/wiki/PolyGraph-Software-Home): _more information about PolyGraph_
 
-A pipeline for connectome graph generation: _more pipeline description_
+[A pipeline for connectome graph generation](https://github.com/travisbthomp/mbmgroup-refs/wiki/Connectome-Generation-Pipeline-Homepage): _more pipeline description_
 
-A pipeline for working with atrophy data: _more pipeline description_
+[A pipeline for working with atrophy data](https://github.com/travisbthomp/mbmgroup-refs/wiki/Atrophy-Analysis-Pipeline-Homepage): _more pipeline description_
