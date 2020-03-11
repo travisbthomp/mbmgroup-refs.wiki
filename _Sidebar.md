@@ -1,4 +1,4 @@
-[BrainNet](https://github.com/travisbthomp/mbmgroup-refs/wiki/BrainNet-Software---Home) (OxMBM) software documentation
+[BrainNet (OxMBM) software documentation](https://github.com/travisbthomp/mbmgroup-refs/wiki/BrainNet-Software---Home) 
 
 PolyGraph (OxMBM) software documentation
 
