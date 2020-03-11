@@ -6,7 +6,7 @@ The OxMBM group develops theoretical mathematical models in addition to open sou
 This resource acts as a point of documentation for: (a) the software that we develop and provide to the community and (b) our experiences using other freely available research software.  Our goal is to document our work, and processes, to facilitate collaboration, reproducibility, and open science.
 
 ## What is documented here?
-BrainNet Software: _more information about BrainNet_
+[BrainNet Software](https://github.com/travisbthomp/mbmgroup-refs/wiki/BrainNet-Software---Home): _more information about BrainNet_
 
 PolyGraph Software: _more information about PolyGraph_
 
