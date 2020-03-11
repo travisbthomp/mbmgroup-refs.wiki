@@ -1,1 +1,1 @@
-For access to collaborative research software: contact [Prof. Alain Goriely] or [Prof. Heather Harrington](https://www.maths.ox.ac.uk/people/heather.harrington/contact)
+For access to collaborative research software (in development): contact [Prof. Alain Goriely](https://www.maths.ox.ac.uk/people/alain.goriely/contact) or [Prof. Heather Harrington](https://www.maths.ox.ac.uk/people/heather.harrington/contact)
