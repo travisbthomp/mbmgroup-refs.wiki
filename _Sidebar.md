@@ -1,6 +1,6 @@
-[BrainNet (OxMBM) software documentation](https://github.com/travisbthomp/mbmgroup-refs/wiki/BrainNet-Software---Home) 
+[BrainNet (OxMBM) software documentation](https://github.com/travisbthomp/mbmgroup-refs/wiki/BrainNet-Software-Home) 
 
-[PolyGraph (OxMBM) software documentation](https://github.com/travisbthomp/mbmgroup-refs/wiki/PolyGraph-Software---Home)
+[PolyGraph (OxMBM) software documentation](https://github.com/travisbthomp/mbmgroup-refs/wiki/PolyGraph-Software-Home)
 
 Connectome Generation Pipeline
 
