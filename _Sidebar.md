@@ -1,6 +1,6 @@
-BrainNet documentation
+BrainNet (OxMBM) software documentation
 
-PolyGraph documentation
+PolyGraph (OxMBM) software documentation
 
 Connectome Generation 
 
