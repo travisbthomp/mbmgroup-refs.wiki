@@ -7,5 +7,10 @@ _text_
 ## Where can I find brain atrophy data?
 Adni, UK biobank, etc.  We have sample atrophy data available (provide link) that is referred to in the documentation of the pipeline(s) endeavoured here. 
 
+## What is a software pipeline?
+A software pipeline is an instantiation of a conceptual process where each step in the conceptual flow is carried out using a specific choice of software.  Here, we discuss [the conceptual pipeline](http://link) in addition to a specific choice of software; we give specific details on how to use the software to accomplish each objective. 
 
+## Related Pages
+[A conceptual pipeline for atrophy analysis](http://link)
 
+_other things_
