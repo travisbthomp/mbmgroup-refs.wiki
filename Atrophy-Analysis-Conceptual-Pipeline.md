@@ -2,7 +2,7 @@
 This pipeline aims to extract data from structural MRI (sMRI) images to evaluate brain atrophy. 
 
 ### Step One -- Preprocessing
-_fill in with preprocessing steps_
+what _is_ the data? and how do we get it into a workable format. 
 
 ### Step Two -- Segmentation
 Segmentation refers to the labelling of brain areas into structurally separate regions -- this is a necessary step to isolate brain regions of interest. Here we will perform segmentations of white matter, grey matter, ventricles and subcortical regions. 
