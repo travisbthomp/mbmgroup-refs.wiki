@@ -21,5 +21,7 @@ These correct for acquisition variations, magnify the contrast between white and
 Segmentation refers to the labelling of brain areas into structurally separate regions -- this is a necessary step to isolate brain regions of interest (ROI) and compute metrics such as ROI volume and cortical thickness. Here we will perform segmentations of white matter, grey matter, ventricles, cortical and and subcortical regions. 
 To perform segmentation, we use [Freesurfer](https://surfer.nmr.mgh.harvard.edu), [ANTs](http://stnava.github.io/ANTs/) and [Mindboggle](http://mindboggle.readthedocs.org/en/latest/). Primarily, Freesurfer's recon-all is used for segmenting the above mentioned areas. In addition, ANTs and Mindboggle are used for the segmentation of cortical areas. Specifically, Mindboggle is used to combine Freesurfer and ANTs segmentations, each of which have disadvantages and fusion is used to compensate for these. 
 
+(Note: ANTs takes in unprocessed NIfTI images and performs in-built preprocessing steps)
+
 ### Step 3 -- Volume, Shape and Surface Analysis
 
