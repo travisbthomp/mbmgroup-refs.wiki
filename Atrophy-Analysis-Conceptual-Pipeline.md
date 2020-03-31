@@ -26,3 +26,4 @@ To perform segmentation, we use [Freesurfer](https://surfer.nmr.mgh.harvard.edu)
 
 ### Step 3 -- Volume, Shape and Surface Analysis
 
+### Step 4 -- Statistical Tests
