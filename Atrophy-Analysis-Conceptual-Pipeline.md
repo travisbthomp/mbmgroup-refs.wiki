@@ -15,6 +15,7 @@ Data is downloaded as a unprocessed NIfTI images. Preprocessing is performed by 
 * Talairach transform computation
 * Intensity Normalization 1
 * Skull Strip
+
 These correct for acquisition variations, magnify the contrast between white and grey matter and prepares data for later recon-all steps. 
 
 ### Step Two -- Segmentation
