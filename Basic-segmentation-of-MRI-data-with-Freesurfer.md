@@ -49,13 +49,14 @@ A full list of optional extensions is provided on the [recon-all documentation](
 
 For example, to run recon-all with hippocampal segmentation, optimised to use 2 cores, the following command would be run: 
 
-`recon-all -all -i /home/directory/subject/image.nii -hippocampal-subfields-T1 -openmp 4 -parallel -subjid subject_id -sd /home/directory/freesurfer_output`
+`recon-all -all -i /home/directory/subject/image.nii -hippocampal-subfields-T1 -openmp 4 -parallel -subjid       
+subject_id -sd /home/directory/freesurfer_output`
 
 ## Output
 
 The output of recon-all will be a directory with the following structure: 
-
-
+ 
+_import file tree structure_
 
 ## What comes next?
 Now that you have segmented some MRI data with Freesurfer you should proceed to [segment the same MRI data with ANTs](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-ANTS).
