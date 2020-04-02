@@ -52,6 +52,8 @@ For example, to run recon-all with hippocampal segmentation, optimised to use 2 
 `recon-all -all -i /home/directory/subject/image.nii -hippocampal-subfields-T1 -openmp 4 -parallel -subjid       
 subject_id -sd /home/directory/freesurfer_output`
 
+Vanilla recon-all can 7+ hours to run to completion. Utilising `-parallel` and `-openmp` can reduce this to 3-4 hours. 
+
 ## Output
 
 The output of recon-all will be a directory with the following structure: 
