@@ -1,0 +1,2 @@
+## What information is on this page?
+We will discuss the step-by-step process of carrying out a basic segmentation of MRI data using _what is the name of the main command?_ command included in [ANTs](http://stnava.github.io/ANTs/).
