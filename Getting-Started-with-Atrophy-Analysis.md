@@ -5,12 +5,12 @@ This page offers a step-by-step guide to acquiring, and setting up, the basic to
 It is assumed that you have on hand sample MRI data for (a) a control (likely cognitively normal) population and (b) a diseased (likely MCI or AD) population.  Data can be obtained by applying to, for instance, the [Adni](http://adni.loni.usc.edu/) neuroimaging initiative or the [UK Biobank](https://www.ukbiobank.ac.uk/). 
 
 ## Tools for segmenting MRI images
-The first step in the [conceptual atrophy analysis pipeline](https://github.com/travisbthomp/mbmgroup-refs/wiki/Atrophy-Analysis-Conceptual-Pipeline) is segmentation of the MRI images.  To carry out the segmentation will use [Freesurfer](https://surfer.nmr.mgh.harvard.edu/) and [ANTS](http://stnava.github.io/ANTs/).  
+The first step in the [conceptual atrophy analysis pipeline](https://github.com/travisbthomp/mbmgroup-refs/wiki/Atrophy-Analysis-Conceptual-Pipeline) is segmentation of the MRI images.  To carry out the segmentation will use [Freesurfer](https://surfer.nmr.mgh.harvard.edu/) and [ANTs](http://stnava.github.io/ANTs/).  
 
 ### Downloading and installing Freesurfer
 _Directions to download and install freesurfer_
 
-### Downloading and installing ANTS
+### Downloading and installing ANTs
 _Directions to download and install ANTS_ (including compiling unless the )
 
 ## Shape analysis
