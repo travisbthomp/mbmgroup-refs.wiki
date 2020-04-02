@@ -20,9 +20,42 @@ If your shell has already been configured, typing `recon-all --help` should outp
 
 We will perform segmentation using by running the recon-all pipeline. The recon-all pipeline includes preprocessing, registration, subcortical segmentation, white-matter/grey-matter segmentation and cortical segmentation. 
 
+### Vanilla recon-all
 To perform vanilla recon-all the following command can be used: 
 
-`recon-all -all -i /home/chaggar/Documents/segmentation_working/CN_ADNI_127_S_0622/CN_2007_ADNI_127_S_0622.nii -subjid CN_ADNI_127_S_0622 -sd /home/chaggar/Documents/segmentation_working/freesurfer_output`
+`recon-all -all -i <input path> -subjid <subject id> -sd <subject directory>`
+
+`-i` input path -- path to input file, including file name and extension. 
+e.g.
+`-i /home/directory/subject/image.nii`
+
+`-subjid` subject id -- an output will be made with the given subject id
+e.g. 
+`-subjid my_name`
+
+`-sd` subject directory -- the output directory into which the subject id output directory will be made
+e.g. 
+`sd /home/directory/freesurfer_output/`
+
+### Optional Extensions 
+
+A full list of optional extensions is provided on the [recon-all documentation](https://surfer.nmr.mgh.harvard.edu/fswiki/recon-all), for our purpose we utilise the following:
+
+`parallel` -- parallelise recon-all pipeline
+
+`-openmp` -- number of cores used; e.g. `-openmp 2`
+
+`hippocampal-subfields-T1` -- include segmentation of hippocampal subfields in segmentation 
+
+For example, to run recon-all with hippocampal segmentation, optimised to use 2 cores, the following command would be run: 
+
+`recon-all -all -i /home/directory/subject/image.nii -hippocampal-subfields-T1 -openmp 4 -parallel -subjid subject_id -sd /home/directory/freesurfer_output`
+
+## Output
+
+The output of recon-all will be a directory with the following structure: 
+
+
 
 ## What comes next?
 Now that you have segmented some MRI data with Freesurfer you should proceed to [segment the same MRI data with ANTs](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-ANTS).
