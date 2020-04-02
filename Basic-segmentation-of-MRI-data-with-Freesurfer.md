@@ -41,11 +41,13 @@ e.g.
 
 A full list of optional extensions is provided on the [recon-all documentation](https://surfer.nmr.mgh.harvard.edu/fswiki/recon-all), for our purpose we utilise the following:
 
-`parallel` -- parallelise recon-all pipeline
+* `-parallel` -- parallelise recon-all pipeline
 
-`-openmp` -- number of cores used; e.g. `-openmp 2`
+* `-openmp` -- number of cores used; e.g. `-openmp 2`
 
-`hippocampal-subfields-T1` -- include segmentation of hippocampal subfields in segmentation 
+* `-hippocampal-subfields-T1` -- include segmentation of hippocampal subfields in segmentation 
+
+* `-mprage` -- Optimise recon-all for NIfTI images acquired with the MPRAGE protocol
 
 For example, to run recon-all with hippocampal segmentation, optimised to use 2 cores, the following command would be run: 
 
