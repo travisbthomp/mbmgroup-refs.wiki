@@ -25,5 +25,12 @@ To perform segmentation, we use [Freesurfer](https://surfer.nmr.mgh.harvard.edu)
 (Note: ANTs takes in unprocessed NIfTI images and performs in-built preprocessing steps)
 
 ### Step 3 -- Volume, Shape and Surface Analysis
+_rename this section to be more in line with analyses that are conceptually 
+different from morphometric analyses (which is now included below)_
+What is volume / shape analysis? Explain briefly
 
-### Step 4 -- Statistical Tests
+
+### Step 4 -- Morphometric analysis
+What is morphometric analysis? Explain briefly
+
+### Step 5 -- Statistical Tests
