@@ -20,4 +20,4 @@ Several features regarding variations in shape properties, for several cerebral 
 _Directions to download and install Mindboggle_
 
 ## What comes next
-You have now downloaded Freesurfer, ANTS and Mindboggle.  The next steps are to [carry out a segmentation with Freesurfer](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-Freesurfer), [produce a segmentation with ANTS](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-ANTS), and [analyse combined results in Mindboggle]().
+You have now downloaded Freesurfer, ANTS and Mindboggle.  The next steps are to [carry out a segmentation with Freesurfer](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-Freesurfer), [produce a segmentation with ANTS](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-ANTS), and [analyse combined results in Mindboggle](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-analysis-of-segmented-data-using-Mindboggle).
