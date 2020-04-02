@@ -13,4 +13,4 @@ A software pipeline is an instantiation of a conceptual process where each step 
 ## What to read next
 Please refer to [A conceptual pipeline for atrophy analysis](https://github.com/travisbthomp/mbmgroup-refs/wiki/Atrophy-Analysis-Conceptual-Pipeline) for a conceptual overview of our group's atrophy analysis pipeline.
 
-Please refer to the [getting started](https://https://github.com/travisbthomp/mbmgroup-refs/wiki/Getting-Started-with-Atrophy-Analysis) guide for a step-by-step guide for downloading and installing the relevant tools. 
+Please refer to the [getting started](https://github.com/travisbthomp/mbmgroup-refs/wiki/Getting-Started-with-Atrophy-Analysis) guide for a step-by-step guide for downloading and installing the relevant tools. 
