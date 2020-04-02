@@ -34,3 +34,6 @@ What is volume / shape analysis? Explain briefly
 What is morphometric analysis? Explain briefly
 
 ### Step 5 -- Statistical Tests
+
+### What comes next?
+To begin carrying out the conceptual steps listed above see our [getting started](https://github.com/travisbthomp/mbmgroup-refs/wiki/Atrophy-Analysis-Conceptual-Pipeline) guide.
