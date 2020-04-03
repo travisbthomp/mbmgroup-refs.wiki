@@ -23,15 +23,38 @@ To perform segmentation, you will also need to download some additional files. F
 
 ## Segmentation using antsCorticalThickness
 
+For reference, our directory is set up in the following way: 
+
+subject_directory \
+├── image.nii \
+└── OASIS-30_Atropos_template \
+├───├── README.txt \
+├───├── T_template0_BrainCerebellumExtractionMask.nii.gz \
+├───├── T_template0_BrainCerebellumMask.nii.gz \
+├───├── T_template0_BrainCerebellum.nii.gz \
+├───├── T_template0_BrainCerebellumProbabilityMask.nii.gz \
+├───├── T_template0_BrainCerebellumRegistrationMask.nii.gz \
+├───├── T_template0_glm_4labelsJointFusion.nii.gz \
+├───├── T_template0_glm_6labelsJointFusion.nii.gz \
+├───└── T_template0.nii.gz \
+├───└── Priors2 \
+├───────├── priors1.nii.gz \
+├───────├── priors2.nii.gz \
+├───────├── priors3.nii.gz \
+├───────├── priors4.nii.gz \
+├───────├── priors5.nii.gz \
+└───────└── priors6.nii.gz \
+
+To run the antsCorticalThickness pipeline, run the following command (if your directory is set up as above): 
 `antsCorticalThickness.sh` \
-`-a /<path>/AD_ADNI_002_S_1018.nii` \
-`-m /<path>/OASIS-30_Atropos_template/T_template0_BrainCerebellumProbabilityMask.nii.gz` \
-`-e /<path>/OASIS-30_Atropos_template/T_template0.nii.gz` \
+`-a /subject_directory/AD_ADNI_002_S_1018.nii` \
+`-m /subject_directory/OASIS-30_Atropos_template/T_template0_BrainCerebellumProbabilityMask.nii.gz` \
+`-e /subject_directory/OASIS-30_Atropos_template/T_template0.nii.gz` \
 `-d 3` \
-`-f /<path>/OASIS-30_Atropos_template/T_template0_BrainCerebellumExtractionMask.nii.gz` \
+`-f /subject_directory/OASIS-30_Atropos_template/T_template0_BrainCerebellumExtractionMask.nii.gz` \
 `-s nii.gz` \
-`-o ANTS_` \
-`-p /<path>/OASIS-30_Atropos_template/Priors2/prior%d.nii.gz` \
-`-t /<path>/OASIS-30_Atropos_template/T_template0_BrainCerebellum.nii.gz'`
+`-o ants_output/` \
+`-p /subject_directory/OASIS-30_Atropos_template/Priors2/prior%d.nii.gz` \
+`-t /subject_directory/OASIS-30_Atropos_template/T_template0_BrainCerebellum.nii.gz'`
 
 ## Output 
