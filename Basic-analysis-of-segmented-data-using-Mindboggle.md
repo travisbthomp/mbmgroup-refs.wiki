@@ -18,7 +18,7 @@ To see if this has worked, try `docker --version`. This should return the versio
 
 The default machine will be set up with 1GB of RAM and access to 1 core. To edit these, use the following commands in terminal: 
 
-`VBoxManage modifyvm default --cpus <cpu allocation>`
+`VBoxManage modifyvm default --cpus <cpu allocation>` \
 `VBoxManage modifyvm default --memory <ram allocation in mb, e.g. 4096>`
 
 #### Run Mindboggle
