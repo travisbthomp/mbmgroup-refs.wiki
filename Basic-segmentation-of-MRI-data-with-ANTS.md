@@ -15,7 +15,23 @@ As with Freesurfer, ANTs utilised command line executables. So, ensure the ANTs 
 
 Restart the terminal and run `antsCorticalThickness.sh`. If the installation has run successfully, this command should produce the CorticalThickness help documentation. 
 
+To perform segmentation, you will also need to download some additional files. Follow [this](https://osf.io/rh9km/) link and download OASIS-30_Atropos_template. This directory should contain: 
+* Brain and cerebellum probability mask 
+* Brain and cerebellum extraction mask
+* Registration templates
+* Segmentation priors
+
 ## Segmentation using antsCorticalThickness
 
+`antsCorticalThickness.sh` \
+`-a /<path>/AD_ADNI_002_S_1018.nii` \
+`-m /<path>/OASIS-30_Atropos_template/T_template0_BrainCerebellumProbabilityMask.nii.gz` \
+`-e /<path>/OASIS-30_Atropos_template/T_template0.nii.gz` \
+`-d 3` \
+`-f /<path>/OASIS-30_Atropos_template/T_template0_BrainCerebellumExtractionMask.nii.gz` \
+`-s nii.gz` \
+`-o ANTS_` \
+`-p /<path>/OASIS-30_Atropos_template/Priors2/prior%d.nii.gz` \
+`-t /<path>/OASIS-30_Atropos_template/T_template0_BrainCerebellum.nii.gz'`
 
 ## Output 
