@@ -59,12 +59,13 @@ Vanilla recon-all can 7+ hours to run to completion. Utilising `-parallel` and `
 ## Output
 
 The output of recon-all will be a directory with the following structure: 
-Subject ID
+
+Subject ID \
 ├── label \
 ├── mri \
-│   ├── orig \
-│   └── transforms \
-│       └── bak \
+├──├── orig \
+├──└── transforms\
+├─────└── bak \
 ├── scripts \
 ├── stats \
 ├── surf \
