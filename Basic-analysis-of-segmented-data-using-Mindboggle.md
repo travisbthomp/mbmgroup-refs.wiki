@@ -39,7 +39,15 @@ Using `docker run nipy/mindboggle`  will run any commands in the root directory 
 
 `docker run -it nipy/mindboggle`
 
-Explore the directories. 
+Use the `ls` command to see the docker environment. It should look like this: 
+
+/opt\
+├── ants-b43df4bfc8 \
+├── data \
+├── freesurfer-6.0.0-min \
+├── mindboggle \
+├── miniconda-latest \
+└── vtk_cpp_tools \
 
 It’s useful for our purposes to mount a local directory to our docker image. This will allow us to access local files and scripts from inside the docker image. To do this, use the following command: 
 
