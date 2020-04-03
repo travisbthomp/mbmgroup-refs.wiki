@@ -3,6 +3,7 @@ We will discuss the step-by-step process of carrying out a basic segmentation of
 
 ## Setting / checking installation and environment variables 
 
+### Installation
 A guide to downloading and installing ANTs can be found here. 
 
 For quick-and-easy installation, download and run the bash script [here](https://github.com/cookpa/antsInstallExample)
@@ -15,6 +16,7 @@ As with Freesurfer, ANTs utilised command line executables. So, ensure the ANTs 
 
 Restart the terminal and run `antsCorticalThickness.sh`. If the installation has run successfully, this command should produce the CorticalThickness help documentation. 
 
+### Additional Files
 To perform segmentation, you will also need to download some additional files. Follow [this](https://osf.io/rh9km/) link and download OASIS-30_Atropos_template. This directory should contain: 
 * Brain and cerebellum probability mask 
 * Brain and cerebellum extraction mask
@@ -45,7 +47,8 @@ subject_directory \
 ├───────├── priors5.nii.gz \
 └───────└── priors6.nii.gz \
 
-To run the antsCorticalThickness pipeline, run the following command (if your directory is set up as above): 
+To run the antsCorticalThickness pipeline, run the following command (lines split for readability): 
+
 `antsCorticalThickness.sh` \
 `-a /subject_directory/AD_ADNI_002_S_1018.nii` \
 `-m /subject_directory/OASIS-30_Atropos_template/T_template0_BrainCerebellumProbabilityMask.nii.gz` \
@@ -57,4 +60,6 @@ To run the antsCorticalThickness pipeline, run the following command (if your di
 `-p /subject_directory/OASIS-30_Atropos_template/Priors2/prior%d.nii.gz` \
 `-t /subject_directory/OASIS-30_Atropos_template/T_template0_BrainCerebellum.nii.gz'`
 
-## Output 
+By default, ANTs will use the all of the cores available for multi-threading. However, if you wish to specify these manually, you can do so by setting the ITK_GLOBAL_DEFAULT_NUMBER_OF_THREADS environment variable. For example, if one wishes to use 4 cores, type the following before executing antsCorticalThickness.sh: 
+
+`export ITK_GLOBAL_DEFAULT_NUMBER_OF_THREADS=2`
