@@ -23,5 +23,31 @@ The default machine will be set up with 1GB of RAM and access to 1 core. To edit
 
 #### Run Mindboggle
 
+First, check if your Docker machine is running the following command and checking its ‘STATUS’: 
+
+`docker-machine ls`
+
+If it is not running, use: 
+
+`docker-machine start default`
+
+Now, before we can start Mindboggle, we need to pull the image from Docker-hub. To do this, use the following command: 
+
+`docker pull nipy/mindboggle` 
+
+Using `docker run nipy/mindboggle`  will run any commands in the root directory of the Docker machine _default_. However, this isn’t much use to us, since there aren’t any such (useful) commands! Instead, open up an interactive terminal in the docker-machine with the Mindboggle image using this command: 
+
+`docker run -it nipy/mindboggle`
+
+Explore the directories. 
+
+It’s useful for our purposes to mount a local directory to our docker image. This will allow us to access local files and scripts from inside the docker image. To do this, use the following command: 
+
+`docker run -it -v /local/directory:/destination/directory nipy/mindboggle`
+
+For example, if I have a directory /home/username/subject_directory that I want to mount into my docker image at a location /working_directory, I would use the following command: 
+
+`docker run -it -v /local/directory:/working_directory nipy/mindboggle` 
+
 To run Mindboggle 
 
