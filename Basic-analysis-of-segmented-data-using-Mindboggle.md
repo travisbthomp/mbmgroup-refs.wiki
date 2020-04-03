@@ -1,5 +1,27 @@
 ## What is on this page?
 This page demonstrates some basic analyses of segmented MRI data using Mindboggle.  If you have not already segmented your MRI data you should first check the [segmenting with Freesurfer](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-Freesurfer) and [segmenting with ANTs](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-ANTS) pages.
 
-
 ## Steps
+
+The easiest way to use Mindboggle is as a Docker image. However, we'll also walk through installation without Docker. 
+
+### Docker
+
+#### Install Docker
+First, make sure docker is installed on your machine. 
+
+For Ubuntu and other Linux installation, see [here](https://docs.docker.com/install/linux/docker-ce/ubuntu/).
+
+For Mac installation, try this [tutorial](https://medium.com/@yutafujii_59175/a-complete-one-by-one-guide-to-install-docker-on-your-mac-os-using-homebrew-e818eb4cfc3). I recommend installing through brew instead of using the Docker app, since the scan eat storage. 
+
+To see if this has worked, try `docker --version`. This should return the version of your current docker installation. 
+
+The default machine will be set up with 1GB of RAM and access to 1 core. To edit these, use the following commands in terminal: 
+
+`VBoxManage modifyvm default --cpus <cpu allocation>`
+`VBoxManage modifyvm default --memory <ram allocation in mb, e.g. 4096>`
+
+#### Run Mindboggle
+
+To run Mindboggle 
+
