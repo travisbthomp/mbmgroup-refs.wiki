@@ -62,26 +62,18 @@ The output of recon-all will be a directory with the following structure:
 Subject ID
 
 ├── label
-
 ├── mri
-
 │   ├── orig
-
 │   └── transforms
-
 │       └── bak
-
 ├── scripts
-
 ├── stats
-
 ├── surf
-
 ├── tmp
-
 ├── touch
-
 └── trash
+***
+
 
 ## What comes next?
 Now that you have segmented some MRI data with Freesurfer you should proceed to [segment the same MRI data with ANTs](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-ANTS).
