@@ -4,7 +4,7 @@ We will discuss the step-by-step process of carrying out a basic segmentation of
 ## Setting / checking installation and environment variables 
 
 ### Installation
-A guide to downloading and installing ANTs can be found here. 
+A guide to downloading and installing ANTs can be found [here](https://github.com/ANTsX/ANTs/wiki/Compiling-ANTs-on-Linux-and-Mac-OS). 
 
 For quick-and-easy installation, download and run the bash script [here](https://github.com/cookpa/antsInstallExample)
 
