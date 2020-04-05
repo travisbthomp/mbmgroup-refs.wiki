@@ -55,7 +55,21 @@ It’s useful for our purposes to mount a local directory to our docker image. T
 
 For example, if I have a directory /home/username/subject_directory that I want to mount into my docker image at a location /working_directory, I would use the following command: 
 
-`docker run -it -v /local/directory:/working_directory nipy/mindboggle` 
+`docker run -it -v /home/username/subject_directory:/working_directory nipy/mindboggle` 
 
-To run Mindboggle 
+The above tree would then be appended with /opt/working_directory
+
+### Using Mindboggle
+
+To use Mindboggle, you will need to be inside a Docker container interactive terminal.
+
+When launching the terminal, mount a directory containing the Freesurfer and ANTs segmentation output. We'll need these to take advantage of Mindboggle's segmentation. 
+
+Mindboggle's full functionality can be run using the following command: 
+
+`mindboggle </opt/working_directory/freesurfer_output/Subject_ID> --ants </opt/working_directory/ANTs_output/antsBrainSegmentation.nii.gz --out </opt/working_directory/Mindboggle_output`
+
+Note that the output is also in the mounted working_directory. Doing this will write the output to your local workspace. 
+
+The command should take approximately 90 minutes to run.
 
