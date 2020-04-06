@@ -94,5 +94,4 @@ You have now downloaded Freesurfer, ANTs, Mindboggle and SPM.  The next steps ar
 1. Segmentation with Freesurfer, ANTs and Mindboggle 
 2. Morphometry with Mindboggle and SPM 
 
-See our step-by-step tutorials on (segmentation)[] and (morphometry)[] for guidance. 
-[carry out a segmentation with Freesurfer](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-Freesurfer), [produce a segmentation with ANTS](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-ANTS), and [analyse combined results in Mindboggle](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-analysis-of-segmented-data-using-Mindboggle).
+See our step-by-step tutorials on [segmentation](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-Freesurfer) and [morphometry](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-analysis-of-segmented-data-using-Mindboggle) for guidance. 
