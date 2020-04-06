@@ -14,12 +14,12 @@ In addition to downloading and installing the code, a licence.txt file is necess
 
 Freesurfer commands are command line executables. As such, check your terminal shell is configured to include Freesurfer commands. You'll need to access your shell setup file. For a bash terminal, you can do this with the following commands: 
 
-`cd ~`
+`cd ~`\
 `vim .bashrc` 
 
 This should open a vim editor with the .bashrc file. Assuming Freesurfer is installed in /usr/local, add the lines below to the end of the file: 
 
-`# Freesurfer set-up`
+`# Freesurfer set-up`\
 `export FREESURFER_HOME=/usr/local/freesurfer`\
 `source $FREESURFER_HOME/SetUpFreeSurfer.sh` 
 
@@ -31,13 +31,13 @@ For quick-and-easy installation, download and run the bash script [here](https:/
 
 As with Freesurfer, ANTs utilised command line executables. So, ensure the ANTs bin is loaded into your shell setup file. To do this is similar to the above: 
 
-`cd ~`
+`cd ~`\
 `vim .bashrc` 
 
 And add the ANTs path to the end of the file: 
 
-`# ANTs set-up`
-`export ANTSPATH=/<directory>/install/bin/`
+`# ANTs set-up`\
+`export ANTSPATH=/<directory>/install/bin/`\
 `export PATH=${ANTSPATH}:$PATH`
 
 Exit and save the vim editor with `esc` followed by `:wq`. Restart the terminal or type `source .bashrc` and try running the `antsCorticaThickness.sh`.If the installation has run successfully, this command should produce the CorticalThickness help documentation. 
