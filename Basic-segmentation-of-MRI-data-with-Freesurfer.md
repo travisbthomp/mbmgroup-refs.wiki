@@ -1,10 +1,13 @@
 ## What information is on this page?
-We will discuss the step-by-step process of carrying the Mindboggle pipeline for segmentation of MRI images. The process can be broken into three sequential parts: 
-1. Freesurfer recon-all 
-2. ANTs CorticalThickness 
-3. Mindboggle fusion 
+We will discuss the step-by-step process of carrying the Mindboggle pipeline for segmentation of MRI images. The process can be broken into three sequential parts, Freesurfer segmentation, ANTs segmentation and Mindboggle fusion. 
 
-## Setting-up
+The page is organised as such: 
+1. [Setting-up](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-Freesurfer#setting-up)
+2. [Freesurfer Segmentation](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-Freesurfer#freesurfer-segmentation)
+3. [ANTs Segmentation](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-Freesurfer#ants-segmentation)
+4. [Mindboggle Fusion](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-Freesurfer#mindboggle)
+
+## 1. Setting-up
 
 ### Necessary Files
 You will need a T1 weighted, non-brain-extracted image. Save this image into a subject directory. We'll assume the following path for the guide: 
@@ -32,7 +35,7 @@ ANTs:\
 
 If this doesn't work. Go back to [Getting Started guide](https://github.com/travisbthomp/mbmgroup-refs/wiki/Getting-Started-with-Atrophy-Analysis) and review the relevant section. 
 
-## Freesurfer Segmentation
+## 2. Freesurfer Segmentation
 
 We will perform segmentation using by running the recon-all pipeline. The recon-all pipeline includes preprocessing, registration, subcortical segmentation, white-matter/grey-matter segmentation and cortical segmentation. 
 
@@ -94,7 +97,7 @@ FS_SUBJECT_001 \
 _WHY DOESN'T FREEVIEW WORK_ 
 _WHAT ELSE CAN WE USE_
 
-## ANTs Segmentation
+## 3. ANTs Segmentation
 
 For ANTs segmentation we will utilise the in-built CorticalThickness pipeline. 
 
@@ -123,7 +126,7 @@ The flags correspond to the following parameters: \
 `-m` -- brain probability mask\
 `-e` -- non-skull stripped anatomical intensity template\
 `-f` -- mask used for brain extraction\
-`-o` -- output prefix appended to each output file\
+`-o` -- output prefix appended to each output file. By default, these are outputted to the present directory.\
 `-p` -- segmentation priors\
 `-t` -- skull stripped anatomical intensity template (same as -e but skull stripped)\
 
@@ -131,7 +134,7 @@ The flags correspond to the following parameters: \
 
 _WHY DOESNT FREEVIEW WORK?!_ 
 
-## Mindboggle 
+## 4. Mindboggle 
 
 ### Activating Docker
 
@@ -152,5 +155,27 @@ Run a Mindboggle container:
 `docker run -it nipy/mindboggle`
 
 ### Running Mindboggle segmentation 
+
+Similarly to FreeSurfer and ANTs, we can perform segmentation using a single command (split for readability): 
+
+`mindboggle <path to Freesurfer recon-all output>`\
+` --out <output path> \`
+` --ants <path to ants segmentation>`
+
+In our case, this would be: 
+
+mindboggle /home/name/segmentations/SUBJECT_001/FS_SUBJECT_001 
+--out /home/name/segmentations/SUBJECT_001/Mindboggle_output 
+--ants $/home/name/segmentations/SUBJECT_001/ants_output/antsBrainSegmentation.nii.gz 
+
+This will run the Mindboggle fusion of Freesurfer and ANTs segmentations, as well as shape extraction functions. If you wish to only run the segmentation fusion, you can do this with by adding `--no_surfaces`: 
+
+mindboggle /home/name/segmentations/SUBJECT_001/FS_SUBJECT_001 
+--out /home/name/segmentations/SUBJECT_001/Mindboggle_output 
+--ants $/home/name/segmentations/SUBJECT_001/ants_output/antsBrainSegmentation.nii.gz 
+--no_surfaces
+
+_insert python method too_
+
 
 
