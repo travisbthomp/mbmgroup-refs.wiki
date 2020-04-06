@@ -6,6 +6,7 @@ The page is organised as such:
 2. [Freesurfer Segmentation](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-Freesurfer#freesurfer-segmentation)
 3. [ANTs Segmentation](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-Freesurfer#ants-segmentation)
 4. [Mindboggle Fusion](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-Freesurfer#mindboggle)
+5. [Next Steps](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-Freesurfer#next-steps)
 
 ## 1. Setting-up
 
@@ -177,5 +178,6 @@ mindboggle /home/name/segmentations/SUBJECT_001/FS_SUBJECT_001
 
 _insert python method too_
 
+## Next Steps
 
-
+Now, we will move on to Morphometry analysis using Mindboggle and SPM.
