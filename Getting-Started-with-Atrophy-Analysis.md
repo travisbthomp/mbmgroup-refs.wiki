@@ -42,6 +42,18 @@ And add the ANTs path to the end of the file:
 
 Exit and save the vim editor with `esc` followed by `:wq`. Restart the terminal or type `source .bashrc` and try running the `antsCorticaThickness.sh`.If the installation has run successfully, this command should produce the CorticalThickness help documentation. 
 
+### Additional Files
+
+Additional Files
+
+To perform segmentation, you will also need to download some additional files. Follow this link and download OASIS-30_Atropos_template. This directory should contain:
+
+* Brain and cerebellum probability mask
+* Brain and cerebellum extraction mask
+* Registration templates
+* Segmentation priors
+
+
 ## Mindboggle
 
 ### Install Docker
