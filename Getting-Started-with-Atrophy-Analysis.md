@@ -44,14 +44,25 @@ Exit and save the vim editor with `esc` followed by `:wq`. Restart the terminal 
 
 ### Additional Files
 
-Additional Files
+To perform segmentation, you will also need to download some additional files. Follow this [link](https://osf.io/rh9km/) and download OASIS-30_Atropos_template. This directory should contain the following: 
 
-To perform segmentation, you will also need to download some additional files. Follow this link and download OASIS-30_Atropos_template. This directory should contain:
-
-* Brain and cerebellum probability mask
-* Brain and cerebellum extraction mask
-* Registration templates
-* Segmentation priors
+OASIS-30_Atropos_template \
+├── README.txt \
+├── T_template0_BrainCerebellumExtractionMask.nii.gz \
+├── T_template0_BrainCerebellumMask.nii.gz \
+├── T_template0_BrainCerebellum.nii.gz \
+├── T_template0_BrainCerebellumProbabilityMask.nii.gz \
+├── T_template0_BrainCerebellumRegistrationMask.nii.gz \
+├── T_template0_glm_4labelsJointFusion.nii.gz \
+├── T_template0_glm_6labelsJointFusion.nii.gz \
+└── T_template0.nii.gz \
+└── Priors2 \
+├───├── priors1.nii.gz \
+├───├── priors2.nii.gz \
+├───├── priors3.nii.gz \
+├───├── priors4.nii.gz \
+├───├── priors5.nii.gz \
+└───└── priors6.nii.gz 
 
 
 ## Mindboggle
