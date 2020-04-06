@@ -45,7 +45,7 @@ subject_directory \
 ├───────├── priors3.nii.gz \
 ├───────├── priors4.nii.gz \
 ├───────├── priors5.nii.gz \
-└───────└── priors6.nii.gz \
+└───────└── priors6.nii.gz 
 
 To run the antsCorticalThickness pipeline, run the following command (lines split for readability): 
 
@@ -59,6 +59,8 @@ To run the antsCorticalThickness pipeline, run the following command (lines spli
 `-o ants_output/` \
 `-p /subject_directory/OASIS-30_Atropos_template/Priors2/prior%d.nii.gz` \
 `-t /subject_directory/OASIS-30_Atropos_template/T_template0_BrainCerebellum.nii.gz'`
+
+
 
 By default, ANTs will use the all of the cores available for multi-threading. However, if you wish to specify these manually, you can do so by setting the ITK_GLOBAL_DEFAULT_NUMBER_OF_THREADS environment variable. For example, if one wishes to use 4 cores, type the following before executing antsCorticalThickness.sh: 
 
