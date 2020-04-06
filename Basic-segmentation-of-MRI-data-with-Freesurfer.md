@@ -1,66 +1,83 @@
 ## What information is on this page?
-We will discuss the step-by-step process of carrying out a basic segmentation of MRI data using the mri-recon-all command included in [Freesurfer](https://surfer.nmr.mgh.harvard.edu/).
+We will discuss the step-by-step process of carrying the Mindboggle pipeline for segmentation of MRI images. The process can be broken into three sequential parts: 
+1. Freesurfer recon-all 
+2. ANTs CorticalThickness 
+3. Mindboggle fusion 
 
-## Setting / checking Freesurfer environment variables
+## Setting-up
 
-### Installation
-If Freesurfer is not already installed on your machine, guidance can be found [here](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall). 
-In addition to downloading and installing the code, a licence.txt file is necessary for executables to run. This can be obtained [here](https://surfer.nmr.mgh.harvard.edu/registration.html). Ensure that the licence file is present in the Freesurfer install folder. For example, if Freesurfer is installed in /usr/local/freesurfer, the licence file should be placed here. 
+### Necessary Files
+You will need a T1 weighted, non-brain-extracted image. Save this image into a subject directory. We'll assume the following path for the guide: 
 
-### Shell set-up
-Freesurfer commands are command line executables. As such, for ease, ensure your terminal shall is configured to include Freesurfer commands. 
+/home/name/segmentations/SUBJECT_001/image.nii
 
-If your shell has already been configured, typing `recon-all --help` should output documentation for the recon-all function. If it does not, add the following to the terminals default setup file: 
+and will abbreviate to ../SUBJECT_001/image.nii. 
 
-`export FREESURFER_HOME=/usr/local/freesurfer`
+We will also need the additional ANTs files. If you do not have these, see [here](https://github.com/travisbthomp/mbmgroup-refs/wiki/Getting-Started-with-Atrophy-Analysis#additional-files). Once you've downloaded the files, the working directory should look something like this: 
 
-`source $FREESURFER_HOME/SetUpFreeSurfer.sh` 
+Segmentations \
+├── SUBJECT_001 \
+├───├── image.nii \
+└── OASIS-30_Atropos_template \
 
-## Segmenting MRI data with Freesurfer
+### Shell
+
+Next, check your terminal has access to Freesurfer, ANTs. You can do the following to check: 
+
+Freesurfer:\
+`recon-all` -- should display recon-all use-guide 
+
+ANTs:\
+`antsCorticalThickness.sh` -- should display CorticalThickness use-guide
+
+If this doesn't work. Go back to [Getting Started guide](https://github.com/travisbthomp/mbmgroup-refs/wiki/Getting-Started-with-Atrophy-Analysis) and review the relevant section. 
+
+## Freesurfer Segmentation
 
 We will perform segmentation using by running the recon-all pipeline. The recon-all pipeline includes preprocessing, registration, subcortical segmentation, white-matter/grey-matter segmentation and cortical segmentation. 
 
 ### Vanilla recon-all
-To perform vanilla recon-all the following command can be used: 
+A vanilla recon-all includes all of the necessary steps to produce segmentations and surface meshes. The command-line syntax is: 
 
 `recon-all -all -i <input path> -subjid <subject id> -sd <subject directory>`
 
 `-i` input path -- path to input file, including file name and extension. 
 e.g.
-`-i /home/directory/subject/image.nii`
+`-I ../SUBJECT_001/image.nii`
 
 `-subjid` subject id -- an output will be made with the given subject id
 e.g. 
-`-subjid my_name`
+`-subjid FS_SUBJECT_001`
 
 `-sd` subject directory -- the output directory into which the subject id output directory will be made
 e.g. 
-`sd /home/directory/freesurfer_output/`
+`sd ../SUBJECT_001/`
+
+`recon-all -all -i /home/name/segmentations/SUBJECT_001/image.nii -subjid FS_SUBJECT_001 -sd /home/name/segmentations/SUBJECT_001/`
 
 ### Optional Extensions 
 
-A full list of optional extensions is provided on the [recon-all documentation](https://surfer.nmr.mgh.harvard.edu/fswiki/recon-all), for our purpose we utilise the following:
+A list of optional extensions is provided on the [recon-all documentation](https://surfer.nmr.mgh.harvard.edu/fswiki/OtherUsefulFlags), or by running `recon-all --help` on the command line. For our purpose we utilise the following:
 
 * `-parallel` -- parallelise recon-all pipeline
 
 * `-openmp` -- number of cores used; e.g. `-openmp 2`
 
-* `-hippocampal-subfields-T1` -- include segmentation of hippocampal subfields in segmentation 
-
 * `-mprage` -- Optimise recon-all for NIfTI images acquired with the MPRAGE protocol
 
-For example, to run recon-all with hippocampal segmentation, optimised to use 2 cores, the following command would be run: 
+* `-hippocampal-subfields-T1` -- include segmentation of hippocampal subfields in segmentation 
 
-`recon-all -all -i /home/directory/subject/image.nii -hippocampal-subfields-T1 -openmp 4 -parallel -subjid       
-subject_id -sd /home/directory/freesurfer_output`
+For example, to run recon-all with hippocampal segmentation, optimised to use 4 cores, the following command would be run: 
 
-Vanilla recon-all can 7+ hours to run to completion. Utilising `-parallel` and `-openmp` can reduce this to 3-4 hours. 
+`recon-all -all -i /home/name/segmentations/SUBJECT_001/image.nii -hippocampal-subfields-T1 -openmp 4 -parallel -subjid subject_id -sd /home/name/segmentations/SUBJECT_001/`
 
-## Output
+Vanilla recon-all can take 7+ hours to run to completion. Utilising `-parallel` and `-openmp` can reduce this to 3-4 hours. 
 
-The output of recon-all will be a directory with the following structure: 
+### Viewing Output
 
-Subject ID \
+The output of running recon-all will be a directory with the following structure: 
+
+FS_SUBJECT_001 \
 ├── label \
 ├── mri \
 ├──├── orig \
@@ -72,7 +89,68 @@ Subject ID \
 ├── tmp \
 ├── touch \
 └── trash \
+ 
+
+_WHY DOESN'T FREEVIEW WORK_ 
+_WHAT ELSE CAN WE USE_
+
+## ANTs Segmentation
+
+For ANTs segmentation we will utilise the in-built CorticalThickness pipeline. 
+
+First, set the optional environment variable, ITK_GLOBAL_DEFAULT_NUMBER_OF_THREADS, for the number of threads used: 
+
+`export ITK_GLOBAL_DEFAULT_NUMBER_OF_THREADS= <n>`
+
+This will allow ANTs to run multi-threading on _n_ number of cores. 
+
+### Running Segmentation
+
+To run the antsCorticalThickness pipeline, run the following command (lines split for readability): 
+
+`antsCorticalThickness.sh` \
+`-a /subject_directory/AD_ADNI_002_S_1018.nii` \
+`-m /subject_directory/OASIS-30_Atropos_template/T_template0_BrainCerebellumProbabilityMask.nii.gz` \
+`-e /subject_directory/OASIS-30_Atropos_template/T_template0.nii.gz` \
+`-d 3` \
+`-f /subject_directory/OASIS-30_Atropos_template/T_template0_BrainCerebellumExtractionMask.nii.gz` \
+`-o ants_output/` \
+`-p /subject_directory/OASIS-30_Atropos_template/Priors2/prior%d.nii.gz` \
+`-t /subject_directory/OASIS-30_Atropos_template/T_template0_BrainCerebellum.nii.gz'`
+
+The flags correspond to the following parameters: \
+`-a` -- raw NIfTI image\
+`-m` -- brain probability mask\
+`-e` -- non-skull stripped anatomical intensity template\
+`-f` -- mask used for brain extraction\
+`-o` -- output prefix appended to each output file\
+`-p` -- segmentation priors\
+`-t` -- skull stripped anatomical intensity template (same as -e but skull stripped)\
+
+### Viewing Output
+
+_WHY DOESNT FREEVIEW WORK?!_ 
+
+## Mindboggle 
+
+### Activating Docker
+
+Assuming you've set-up Docker as our previous guide. You will need to run the following commands to activate the Mindboggle Docker container: 
+
+Start the docker machine: 
+`docker-machine start default`
+
+Set environment variables and configure shell: 
+`docker-machine env`\
+`eval $(docker-machine env)`
+
+Check you have the Mindboggle image: 
+`docker ps -a` \ 
+_nipy/mindboggle_ should come up under IMAGE if it has already been pulled.
+
+Run a Mindboggle container: 
+`docker run -it nipy/mindboggle`
+
+### Running Mindboggle segmentation 
 
 
-## What comes next?
-Now that you have segmented some MRI data with Freesurfer you should proceed to [segment the same MRI data with ANTs](https://github.com/travisbthomp/mbmgroup-refs/wiki/Basic-segmentation-of-MRI-data-with-ANTS).
