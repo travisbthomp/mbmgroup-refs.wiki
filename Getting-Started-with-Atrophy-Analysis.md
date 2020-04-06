@@ -11,26 +11,36 @@ The first step in the [conceptual atrophy analysis pipeline](https://github.com/
 If Freesurfer is not already installed on your machine, guidance can be found [here](https://surfer.nmr.mgh.harvard.edu/fswiki/DownloadAndInstall).
  
 In addition to downloading and installing the code, a licence.txt file is necessary for executables to run. This can be obtained [here](https://surfer.nmr.mgh.harvard.edu/registration.html). Ensure that the licence file is present in the Freesurfer install folder. For example, if Freesurfer is installed in /usr/local/freesurfer, the licence file should be placed here. 
-Freesurfer commands are command line executables. As such, for ease, ensure your terminal shall is configured to include Freesurfer commands. 
 
-If your shell has already been configured, typing `recon-all --help` should output documentation for the recon-all function. If it does not, add the following to the terminals default setup file: 
+Freesurfer commands are command line executables. As such, check your terminal shell is configured to include Freesurfer commands. You'll need to access your shell setup file. For a bash terminal, you can do this with the following commands: 
 
-`export FREESURFER_HOME=/usr/local/freesurfer`
+`cd ~`
+`vim .bashrc` 
 
+This should open a vim editor with the .bashrc file. Assuming Freesurfer is installed in /usr/local, add the lines below to the end of the file: 
+
+`# Freesurfer set-up`
+`export FREESURFER_HOME=/usr/local/freesurfer`\
 `source $FREESURFER_HOME/SetUpFreeSurfer.sh` 
 
+Exit and save the vim editor with `esc` followed by `:wq`. Restart the terminal or type `source .bashrc` and try running the `recon-all` Freesurfer command. If the installation has been successful, this command should display documentation for using recon-all. 
 ## ANTs
 A guide to downloading and installing ANTs can be found [here](https://github.com/ANTsX/ANTs/wiki/Compiling-ANTs-on-Linux-and-Mac-OS). 
 
 For quick-and-easy installation, download and run the bash script [here](https://github.com/cookpa/antsInstallExample)
 
-As with Freesurfer, ANTs utilised command line executables. So, ensure the ANTs bin is loaded into your shell setup. To do this, add the following to your setup file: 
+As with Freesurfer, ANTs utilised command line executables. So, ensure the ANTs bin is loaded into your shell setup file. To do this is similar to the above: 
 
+`cd ~`
+`vim .bashrc` 
+
+And add the ANTs path to the end of the file: 
+
+`# ANTs set-up`
 `export ANTSPATH=/<directory>/install/bin/`
-
 `export PATH=${ANTSPATH}:$PATH`
 
-Restart the terminal and run `antsCorticalThickness.sh`. If the installation has run successfully, this command should produce the CorticalThickness help documentation. 
+Exit and save the vim editor with `esc` followed by `:wq`. Restart the terminal or type `source .bashrc` and try running the `antsCorticaThickness.sh`.If the installation has run successfully, this command should produce the CorticalThickness help documentation. 
 
 ## Mindboggle
 
