@@ -31,6 +31,9 @@ To open the SPM GUI, start MATLAB and run `spm` from the command line. A windows
 
 ![](https://github.com/travisbthomp/mbmgroup-refs/blob/master/images/SPM_start.png)
 
+
+The upper left panel is the SPM12 Menu window. Below it is a status window, showing the progress of operations. To the right is the graphics window, which will show any and all plots produced by SPM. You can close the status and graphics windows -- they will reopen as needed. 
+
 ### Check Image Registration
 
 SPM uses registration based methods for segmentation and spatial normalisation, typically in-reference to the MNI152 averaged brain. For this purpose, we need to check that the images we have are already _somewhat_ aligned with the MNI152 averaged brain. \
