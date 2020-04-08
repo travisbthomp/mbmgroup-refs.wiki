@@ -29,7 +29,7 @@ This guide will take you through using the SPM’s graphical user interface (GUI
 ### Start SPM
 To open the SPM GUI, start MATLAB and run `spm` from the command line. A windows will open that presents various analysis modalities in SPM. Click ‘PET/VBM’. MATLAB will now open the GUI for conducting VBM and it should look something like this: 
 
-_insert picture_ 
+![](https://github.com/travisbthomp/mbmgroup-refs/blob/master/images/SPM_start.png)
 
 ### Check Image Registration
 
