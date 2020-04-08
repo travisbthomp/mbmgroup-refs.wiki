@@ -26,9 +26,12 @@ The SPM process produces many additional files for each .nii image. Because of t
 
 This guide will take you through using the SPM’s graphical user interface (GUI) to perform voxel based morphometry (VBM). 
 
+### Start SPM
 To open the SPM GUI, start MATLAB and run `spm` from the command line. A windows will open that presents various analysis modalities in SPM. Click ‘PET/VBM’. MATLAB will now open the GUI for conducting VBM and it should look something like this: 
 
-![](/Users/pavanchaggar/Desktop/Screenshot 2020-04-08 at 20.18.32 (2).png)
+_insert picture_ 
+
+### Check Image Registration
 
 SPM uses registration based methods for segmentation and spatial normalisation, typically in-reference to the MNI152 averaged brain. For this purpose, we need to check that the images we have are already _somewhat_ aligned with the MNI152 averaged brain. \
 To do this: 
@@ -38,8 +41,17 @@ To do this:
 4. Inspect the image: are they already somewhat aligned? The centre fore each image should roughly line up. If they do, you’re all set to move forward to [here](link to dartel). If not, go to the next step. 
 5. Close down the display window, head back to the SPM12 Menu GUI and click Display. Choose one of the data images you want to realign. You will need to locate the anterior commissure, which is where we define 0,0,0, in our MNI152 space. See here for reference images. It is not important you set it exactly, it only needs to be in the right area. Once you've got the cursor near the anterior commissure, click 'Set Origin' at the bottom left of the display window. This will set the mm coordinates of your cursor to 0,0,0. Select 'Reorient' button to the right and click 'Done' in the window that comes up. This will save your changes to the NIfTI image. Now the image is ready to be processed! 
 
+### Segmentation
+
 The next process we're going to do is segmentation of grey matter, white matter and CSF. To do this, click the 'Batch' button in the SPM12 Menu window (In the lower green panel). In the batch window, go to SPM -> Spatial -> Segment. Alternatively, click 'segment' on the SPM12 menu window. Though, it is good to know where things are in the batch interface. \
-For now, we just need to add the images we wish to be segmented. These are entered under Channel->Volumes. Select all the files to be segmented. We will leave the other settings to their default value. 
+For now, we just need to add the images we wish to be segmented. These are entered under Channel->Volumes. Select all the files to be segmented. We will leave the other settings to their default value. Click the green go button in the menu bar to tell this to run. 
+
+### Spatial Normalisation
+
+### General Linear Model
+
+
+
 
  
 
