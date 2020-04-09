@@ -87,7 +87,53 @@ Before we start with the GLM, we need to create a .csv file with the brain volum
 
 To do this, open up the batch editor and click SPM -> Util -> Tissue Volume. You will need to provide the segmentation .mat files, these can be found in each subject directory. You will also need to provide a name for the output file, for e.g. 'volumes'. After you run this process, volumes.csv should be saved in your working directory. 
 
-### General Linear Model 
+### 3.6 General Linear Model 
+
+We are now ready to use SPMs GLM framework to run voxel-wise statistics on our normalised images. 
+
+#### Specify model
+Firstly, in the SPM12 Menu window, click _Basic Model_. This will open up a batch window for setting up the GLM. For our purpose here, we'll set up a simple two-sample t-test to compare between AD and CN subjects. 
+
+In the _Directory_ field, simply specify the directory you wish the output file to be saved. The output of this stage will be a single SPM.mat file. 
+
+In the _Design_ field, select two-sample t-test (we'll cover more sophisticated models later). You will see some new fields appear: you need to add one group (AD subjects) to _Group 1 scans_ and the other group (CN subjects) to _Group 2 scans_. 
+
+Next, scroll down to _Global Calculation_ and select the option 'User'. A new field _Global values_ will appear. This needs to be populated with the total brain volumes of each scan. To do this, we are going to use the volumes.csv file we made in the previous step. \ 
+Go to the MATLAB command line and enter 'readable volumes.csv' (assuming the .csv file is in the current working directory). This will load the values into your MATLAB workspace. Now, go back to the batch editor and enter the following in _Global values_: 
+
+`volumes(:,2)+volumes(:,3)+volumes(:,4)`
+
+This will populate the field with the total brain volume of each subject. 
+
+In the _Normalisation_ field, select 'Proportional'. 
+
+We're now ready to run. Click the green go button and save the batch and script. 
+
+#### Review model 
+
+To review the model we've created, select _Review_ on the SPM12 Menu window and select the SPM.mat file created by the previous step. 
+It should look something like this: 
+_add picture_ 
+
+#### Model Estimation
+
+To estimate the parameters for the GLM, select _Estimate_ in the SPM12 Menu window. This will open up the batch editor. We only need to provide the SPM.mat file in _Select SPM.mat_ and click run. 
+
+#### Results 
+
+We've now run VBM! To see the results, select _Results_ in the SPM12 Menu window. A file selection window will open -- you need to select the SPM.mat file we've created for this GLM. After this, you will be asked to pick a contrast. Since we have not defined any, we'll need to do so. To do this, click _Define new contrast_. 
+
+For the name of this contrast set it to AD vs. CN. We are going to select a t-contrast and enter `1 -1` in the contrast field. This will compare the AD subjects to the CN subjects. A new window will called SPM12 Stats: Results will appear with some options. Click the following: \ 
+Apply masking -- none
+p-value adjustment to control -- none 
+Threshold -- 0.05
+extend Voxels -- 0
+
+In the case where we have a large data set, we would use a family wise error (FWE) to control false positives. However, in the case where we have few subjects and low power, we will ignore these. Once you've selected these options, the results should appear in the graphical display window and should look something like this: 
+
+_insert picture_ 
+
+You have now completed the VBM pipeline!
 
 
 
