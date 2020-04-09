@@ -46,7 +46,6 @@ To do this:
 
 ![](https://github.com/travisbthomp/mbmgroup-refs/blob/master/images/Anterior_Commissure.png)
 
-
 It is not important you set it exactly, it only needs to be in the right area. Once you've got the cursor near the anterior commissure, click 'Set Origin' at the bottom left of the display window. This will set the mm coordinates of your cursor to 0,0,0. Select 'Reorient' button to the right and click 'Done' in the window that comes up. This will save your changes to the NIfTI image. Now the image is ready to be processed! 
 
 ### Segmentation
