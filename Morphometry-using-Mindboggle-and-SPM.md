@@ -41,7 +41,7 @@ To do this:
 1. Click ‘Check Reg’ in the lower green panel of the SPM12 Menu display. 
 2. Select an image from your data set
 3. Select the MNI152T1.nii file from the /spm/canonical/ directory (in the SPM source directory) and click done. A new window with 6 displayed should show up, 3 for each axis of your data and MNI152T1 image.
-4. Inspect the image: are they already somewhat aligned? The centre fore each image should roughly line up. If they do, you’re all set to move forward to [here](link to dartel). If not, go to the next step. 
+4. Inspect the image: are they already somewhat aligned? The centre fore each image should roughly line up. If they do, you’re all set to move forward to [here](https://github.com/travisbthomp/mbmgroup-refs/wiki/Morphometry-using-Mindboggle-and-SPM#spatial-normalisation-using-dartel). If not, go to the next step. 
 5. Close down the display window, head back to the SPM12 Menu GUI and click Display. Choose one of the data images you want to realign. You will need to locate the anterior commissure, which is where we define 0,0,0, in our MNI152 space. Here is a reference image:
 
 ![](https://github.com/travisbthomp/mbmgroup-refs/blob/master/images/Anterior_Commissure.png)
@@ -55,6 +55,13 @@ For now, we just need to add the images we wish to be segmented. These are enter
 
 ### Spatial Normalisation using Dartel
 
+Using the spatial normalisation tool, Dartel, we will first create a template image and then define a transformation to standard MNI space. The template image is an averaged image of all of the images in your dataset that is used for the transformation. This allows uniqueness among images; i.e. if all images were individually transformed to standard space, their differences would disappear! Using a template gives a course-grained transformation that allows for comparisons between groups. 
+
+To start, open the batch window. Remember, you can do this by clicking 'Batch' in the SPM12 Menu window. From here, find the following option: SPM -> Tools -> Dartel Tools -> Run Dartel (Create Template). The window that opens will have many options, but, for now, we just need to add the images. 
+
+Click 'Images'. You should see an option, 'New: Images', appear in the box below. Click this **twice**. We need to add two images per subject: a grey matter segmentation and white matter images. In your subject directories, these will be rc1*.nii and rc2*.nii respectively. Add all of the rc1*.nii images to the first _Fields_ field and all of the rc2*.nii images to the second. The subject images should specified in the same order both _Images_ fields. 
+
+We're going to leave the default settings in for now. So, once you've added the images, click the green run button. 
 ### General Linear Model
 
 
