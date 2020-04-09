@@ -111,7 +111,7 @@ If this has all worked, then an interactive terminal should open up. Run the `ls
 
 ## SPM
 
-SPM is a MATLAB toolbox and therefore requires MATLAB to run! To install MATLAB, see the MathWork (website)[https://uk.mathworks.com/products/get-matlab.html?s_tid=gn_getml] for the appropriate installation. 
+SPM is a MATLAB toolbox and therefore requires MATLAB to run! To install MATLAB, see the MathWork [website](https://uk.mathworks.com/products/get-matlab.html?s_tid=gn_getml) for the appropriate installation. 
 
 To run SPM, you will need to download the SPM package, which can be found on the SPM [website](https://www.fil.ion.ucl.ac.uk/spm-statistical-parametric-mapping/). 
 
@@ -119,7 +119,7 @@ Once this is done, you can run SPM by opening MATLAB and run the following on th
 `addpath('path/to/SPM)`\
 `savepath`
 
-Run `spm` from the command line. The SPM GUI should launch if the installation has been successful. 
+From within Matlab: type `spm` in the command window and hit enter. The SPM GUI should launch if the installation has been successful. 
 
 
 ## What comes next
