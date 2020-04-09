@@ -26,7 +26,7 @@ The SPM process produces many additional files for each .nii image. Because of t
 
 This guide will take you through using the SPM’s graphical user interface (GUI) to perform voxel based morphometry (VBM). 
 
-### Start SPM
+### 3.1 Start SPM
 To open the SPM GUI, start MATLAB and run `spm` from the command line. A windows will open that presents various analysis modalities in SPM. Click ‘PET/VBM’. MATLAB will now open the GUI for conducting VBM and it should look something like this: 
 
 ![](https://github.com/travisbthomp/mbmgroup-refs/blob/master/images/SPM_start.png)
@@ -34,7 +34,7 @@ To open the SPM GUI, start MATLAB and run `spm` from the command line. A windows
 
 The upper left panel is the SPM12 Menu window. Below it is a status window, showing the progress of operations. To the right is the graphics window, which will show any and all plots produced by SPM. You can close the status and graphics windows -- they will reopen as needed. 
 
-### Check Image Registration
+### 3.2 Check Image Registration
 
 SPM uses registration based methods for segmentation and spatial normalisation, typically in-reference to the MNI152 averaged brain. For this purpose, we need to check that the images we have are already _somewhat_ aligned with the MNI152 averaged brain. \
 To do this: 
@@ -48,14 +48,14 @@ To do this:
 
 It is not important you set it exactly, it only needs to be in the right area. Once you've got the cursor near the anterior commissure, click 'Set Origin' at the bottom left of the display window. This will set the mm coordinates of your cursor to 0,0,0. Select 'Reorient' button to the right and click 'Done' in the window that comes up. This will save your changes to the NIfTI image. Now the image is ready to be processed! 
 
-### Segmentation
+### 3.3 Segmentation
 
 The next process we're going to do is segmentation of grey matter, white matter and CSF. To do this, click the 'Batch' button in the SPM12 Menu window (In the lower green panel). In the batch window, go to SPM -> Spatial -> Segment. Alternatively, click 'segment' on the SPM12 menu window. Though, it is good to know where things are in the batch interface. \
 For now, we just need to add the images we wish to be segmented. These are entered under Channel->Volumes. Select all the files to be segmented. We will leave the other settings to their default value. Click the green go button in the menu bar to tell this to run. 
 
 Before we exit the window, click File -> Save Batch and Script. This will save the batch set up and can be loaded next time for you to run. Give it an appropriate file name. For e.g. spm_pipeline_segment. 
 
-### Spatial Normalisation using Dartel
+### 3.4 Spatial Normalisation using Dartel
 
 Using the spatial normalisation tool, Dartel, we will first create a template image and then define a transformation to standard MNI space. The template image is an averaged image of all of the images in your dataset that is used for the transformation. This allows uniqueness among images; i.e. if all images were individually transformed to standard space, their differences would disappear! Using a template gives a course-grained transformation that allows for comparisons between groups. 
 
@@ -79,5 +79,18 @@ The final field you need to edit now is _Preserve_. Select _Preserve amount_. Th
 
 Click the green run button and save the batch file and script. 
 
-This completed the normalisation stage and we're now ready to run the general linear model framework to compute appropriate statistics between groups. 
+This completed the normalisation stage and we're almost ready to run the general linear model framework.
+
+### 3.5 Tissue volumes
+
+Before we start with the GLM, we need to create a .csv file with the brain volumes of each of our subject. In our case, we're going to retrieve these by summing up the total grey matter, white matter and CSF from our segmentations. 
+
+To do this, open up the batch editor and click SPM -> Util -> Tissue Volume. You will need to provide the segmentation .mat files, these can be found in each subject directory. You will also need to provide a name for the output file, for e.g. 'volumes'. After you run this process, volumes.csv should be saved in your working directory. 
+
+### General Linear Model 
+
+
+
+
+
 
