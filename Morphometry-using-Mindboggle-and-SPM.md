@@ -53,7 +53,7 @@ It is not important you set it exactly, it only needs to be in the right area. O
 The next process we're going to do is segmentation of grey matter, white matter and CSF. To do this, click the 'Batch' button in the SPM12 Menu window (In the lower green panel). In the batch window, go to SPM -> Spatial -> Segment. Alternatively, click 'segment' on the SPM12 menu window. Though, it is good to know where things are in the batch interface. \
 For now, we just need to add the images we wish to be segmented. These are entered under Channel->Volumes. Select all the files to be segmented. We will leave the other settings to their default value. Click the green go button in the menu bar to tell this to run. 
 
-### Spatial Normalisation
+### Spatial Normalisation using Dartel
 
 ### General Linear Model
 
