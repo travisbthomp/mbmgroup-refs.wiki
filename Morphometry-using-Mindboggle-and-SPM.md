@@ -59,17 +59,25 @@ Before we exit the window, click File -> Save Batch and Script. This will save t
 
 Using the spatial normalisation tool, Dartel, we will first create a template image and then define a transformation to standard MNI space. The template image is an averaged image of all of the images in your dataset that is used for the transformation. This allows uniqueness among images; i.e. if all images were individually transformed to standard space, their differences would disappear! Using a template gives a course-grained transformation that allows for comparisons between groups. 
 
+#### Create Template
+
 To start, open the batch window. Remember, you can do this by clicking 'Batch' in the SPM12 Menu window. From here, find the following option: SPM -> Tools -> Dartel Tools -> Run Dartel (Create Template). The window that opens will have many options, but, for now, we just need to add the images. 
 
-Click 'Images'. You should see an option, 'New: Images', appear in the box below. Click this **twice**. We need to add two images per subject: a grey matter segmentation and white matter images. In your subject directories, these will be rc1*.nii and rc2*.nii respectively. Add all of the rc1*.nii images to the first _Fields_ field and all of the rc2*.nii images to the second. The subject images should specified in the same order both _Images_ fields. 
+Click 'Images'. You should see an option, 'New: Images', appear in the box below. Click this **twice**. We need to add two images per subject: a grey matter segmentation and white matter images. In your subject directories, these will be rc1*.nii and rc2*.nii respectively. Add all of the rc1*.nii images to the first _Images_ field and all of the rc2*.nii images to the second. The subject images should specified in the same order both _Images_ fields. 
 
 We're going to leave the default settings in for now. So, once you've added the images, click the green run button. This might take a while to run. Save the batch and script, as we did with segment. 
 
+#### Normalise to MNI space 
 
-### General Linear Model
+Once the template step is completed, we need to normalised the images to MNI space. In the batch interface, click SPM -> Tools -> Dartel Tools -> Normalise to MNI space. 
 
+The for field _Template_ we need to select the template that was made in the previous step. This should be called Template_6.nii and located in the directory of the first subject you loaded in the previous step.
 
+In the next field _Select according to_, select _Many subjects_. This should display two subfields, _Flow fields_ and Images. You will need to select the flow fields created for each subject in the previous step. These will be located in the subject directory with the filename u_*.nii. For _Images_ specify the grey matter images for each subject. These will be the c1*.nii in each subject directory, created during segmentation. 
 
+The final field you need to edit now is _Preserve_. Select _Preserve amount_. This will inversely scale the intensity of each region with the deformation field. i.e. If an area grows, the intensity in the area will be reduced. 
 
- 
+Click the green run button and save the batch file and script. 
+
+This completed the normalisation stage and we're now ready to run the general linear model framework to compute appropriate statistics between groups. 
 
