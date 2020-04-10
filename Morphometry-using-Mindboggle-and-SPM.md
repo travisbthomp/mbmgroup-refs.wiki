@@ -98,7 +98,7 @@ In the _Directory_ field, simply specify the directory you wish the output file 
 
 In the _Design_ field, select two-sample t-test (we'll cover more sophisticated models later). You will see some new fields appear: you need to add one group (AD subjects) to _Group 1 scans_ and the other group (CN subjects) to _Group 2 scans_. 
 
-Next, scroll down to _Global Calculation_ and select the option 'User'. A new field _Global values_ will appear. This needs to be populated with the total brain volumes of each scan. To do this, we are going to use the volumes.csv file we made in the previous step.\ 
+Next, scroll down to _Global Calculation_ and select the option 'User'. A new field _Global values_ will appear. This needs to be populated with the total brain volumes of each scan. To do this, we are going to use the volumes.csv file we made in the previous step. 
 Go to the MATLAB command line and enter 'readtable volumes.csv' (assuming the .csv file is in the current working directory). This will load the values into your MATLAB workspace. Now, go back to the batch editor and enter the following in _Global values_: 
 
 `volumes(:,2)+volumes(:,3)+volumes(:,4)`
