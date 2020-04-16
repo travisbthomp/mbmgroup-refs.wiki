@@ -30,8 +30,9 @@ Mindboggle is used for surface morphometry, examining how the surface shape of t
 
 ### Step 4 -- Statistical Tests
 
-SPMs general linear model (GLM) framework is used to produce statistical parametric maps. 
-_details to be described more, e.g. family wise error_ 
+For analysis in SPM, we utilise the in-built GLM framework to conduct analysis. In the first instance, we can conduct a simple analysis to compare the differences between Alzheimer’s and cognitively normal patients in VBM and TBM. For VBM, we can utilise a one-way ANOVA to compare voxel based differences between images. This will produce a statistical parametric map showing the areas of voxel-wise intensity differences between the two groups. It will not provide information about the growth or contraction of brain areas, only the voxel-wise differences between groups. 
+We can assess growth and contraction by doing analysis on the Jacboian determinants produced by the spatial normalisation. To do this, we can use a two-way T-test to calculate growth and contraction using opposing contrasts.
+
 
 ### What comes next?
 To begin carrying out the conceptual steps listed above see our [getting started](https://github.com/travisbthomp/mbmgroup-refs/wiki/Getting-Started-with-Atrophy-Analysis) guide.
