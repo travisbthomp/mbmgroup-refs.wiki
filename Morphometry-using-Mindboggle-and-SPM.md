@@ -41,7 +41,7 @@ To do this:
 1. Click ‘Check Reg’ in the lower green panel of the SPM12 Menu display. 
 2. Select an image from your data set
 3. Select the MNI152T1.nii file from the /spm/canonical/ directory (in the SPM source directory) and click done. A new window with 6 displayed should show up, 3 for each axis of your data and MNI152T1 image.
-4. Inspect the image: are they already somewhat aligned? The centre fore each image should roughly line up. If they do, you’re all set to move forward to [here](https://github.com/travisbthomp/mbmgroup-refs/wiki/Morphometry-using-Mindboggle-and-SPM#spatial-normalisation-using-dartel). If not, go to the next step. 
+4. Inspect the image: are they already somewhat aligned? The centre fore each image should roughly line up. If they do, you’re all set to move forward to [here](https://github.com/travisbthomp/mbmgroup-refs/wiki/Morphometry-using-Mindboggle-and-SPM#33-segmentation). If not, go to the next step. 
 5. Close down the display window, head back to the SPM12 Menu GUI and click Display. Choose one of the data images you want to realign. You will need to locate the anterior commissure, which is where we define 0,0,0, in our MNI152 space. Here is a reference image:
 
 ![](https://github.com/travisbthomp/mbmgroup-refs/blob/master/images/Anterior_Commissure.png)
