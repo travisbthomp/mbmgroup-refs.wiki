@@ -75,9 +75,9 @@ Once the template step is completed, we need to normalised the images to MNI spa
 
 For the field _Template_ we need to select the template that was made in the previous step. This should be called Template_6.nii and located in the directory of the first subject you loaded in the previous step.
 
-In the next field _Select according to_, select _Many subjects_. This should display two subfields, _Flow fields_ and Images. You will need to select the flow fields created for each subject in the previous step. These will be located in the subject directory with the filename u_*.nii. For _Images_ specify the grey matter images for each subject. These will be the c1*.nii in each subject directory, created during segmentation. 
+In the next field _Select according to_, select 'Many subjects'. This should display two subfields, _Flow fields_ and _Images_. You will need to select the flow fields created for each subject in the previous step. These will be located in the subject directory with the filename u_*.nii. For _Images_ specify the grey matter images for each subject. These will be the c1*.nii in each subject directory, created during segmentation. 
 
-The final field you need to edit now is _Preserve_. Select _Preserve amount_. This will inversely scale the intensity of each region with the deformation field. i.e. If an area grows, the intensity in the area will be reduced. 
+The final field you need to edit now is _Preserve_. Select 'Preserve amount'. This will inversely scale the intensity of each region with the deformation field. i.e. If an area grows, the intensity in the area will be reduced. 
 
 Click the green run button and save the batch file and script. 
 
