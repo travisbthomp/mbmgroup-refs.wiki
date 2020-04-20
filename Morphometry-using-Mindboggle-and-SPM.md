@@ -52,8 +52,14 @@ It is not important you set it exactly, it only needs to be in the right area. O
 ### 3.3 Segmentation
 
 The next process we're going to do is segmentation of grey matter, white matter and CSF. To do this, click the 'Batch' button in the SPM12 Menu window (In the lower green panel). In the batch window, navigate to SPM -> Spatial -> Segment. Alternatively, click 'segment' on the SPM12 menu window. Though, it is good to know where things are in the batch interface. \
+
 For now, we just need to add the images we wish to be segmented. These are entered in the _Volumes_ field. Select all the files you wish to segment. \
-Next, you will see multiple fields for Tissues, with each _Tissue_ corresponding to a different feature of the brain MRI. The first and second _Tissue_ fields corresponds to grey matter and white matter respectively. In each of these, there should be a subfield called _Native Tissue_, set these two 'Native and Dartel Imported'. For the third _tissue_ field, corresponding to CSF, leave _Native Tissue_ set to 'Native Space'. The last three _tissue_ fields correspond to the skull, soft tissue around the skull and undefined space outside the brain; set the _Native Space_ field in these three options to 'None'. \ 
+
+Next, you will see multiple fields for Tissues, with each _Tissue_ corresponding to a different feature of the brain MRI.\
+The first and second _Tissue_ fields corresponds to grey matter and white matter respectively. In each of these, there should be a subfield called _Native Tissue_, set these two 'Native and Dartel Imported'.\
+For the third _tissue_ field, corresponding to CSF, leave _Native Tissue_ set to 'Native Space'.\
+The last three _tissue_ fields correspond to the skull, soft tissue around the skull and undefined space outside the brain; set the _Native Space_ field in these three options to 'None'.\ 
+
 We will leave the remaining fields to their default values. Click the green go arrow to start the segmentations.
 
 Before we exit the window, click File -> Save Batch and Script. This will save the batch set up and can be loaded next time for you to run. Give it an appropriate file name. For e.g. spm_pipeline_segment. 
