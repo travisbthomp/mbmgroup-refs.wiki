@@ -17,7 +17,7 @@ If you have not already installed Mindboggle and SPM, head to our [getting start
 _will fill in for mindboggle later_ 
 
 ### SPM
-The SPM process produces many additional files for each .nii image. Because of this, we recommend organising the subjects into separate subject directories, each containing their respective images.
+The SPM process produces many additional files for each nifti image. Because of this, we recommend organising the subjects into separate subject directories, each containing their respective images.
 
 
 ## 2. Morphometry using Mindboggle
