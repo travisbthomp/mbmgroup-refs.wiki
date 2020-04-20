@@ -32,17 +32,18 @@ To open the SPM GUI, start MATLAB and run `spm` from the command line. A windows
 ![](https://github.com/travisbthomp/mbmgroup-refs/blob/master/images/SPM_start.png)
 
 
-The upper left panel is the SPM12 Menu window. Below it is a status window, showing the progress of operations. To the right is the graphics window, which will show any and all plots produced by SPM. You can close the status and graphics windows -- they will reopen as needed. 
+The upper left panel is the SPM12 Menu window. Below it is a status window, showing the progress of operations. To the right is the graphics window, which will show any and all plots produced by SPM.
 
 ### 3.2 Check Image Registration
 
-SPM uses registration based methods for segmentation and spatial normalisation, typically in-reference to the MNI152 averaged brain. For this purpose, we need to check that the images we have are already _somewhat_ aligned with the MNI152 averaged brain. \
+SPM uses registration based methods for segmentation and spatial normalisation, using the MNI-152 averaged brain as a reference. For this purpose, we need to check that the images we have are already _somewhat_ aligned with the MNI152 averaged brain. \
+
 To do this: 
 1. Click ‘Check Reg’ in the lower green panel of the SPM12 Menu display. 
 2. Select an image from your data set
-3. Select the MNI152T1.nii file from the /spm/canonical/ directory (in the SPM source directory) and click done. A new window with 6 displayed should show up, 3 for each axis of your data and MNI152T1 image.
-4. Inspect the image: are they already somewhat aligned? The centre fore each image should roughly line up. If they do, you’re all set to move forward to [here](https://github.com/travisbthomp/mbmgroup-refs/wiki/Morphometry-using-Mindboggle-and-SPM#33-segmentation). If not, go to the next step. 
-5. Close down the display window, head back to the SPM12 Menu GUI and click Display. Choose one of the data images you want to realign. You will need to locate the anterior commissure, which is where we define 0,0,0, in our MNI152 space. Here is a reference image:
+3. Also select the MNI152T1.nii file from the /spm/canonical/ directory (in the SPM source directory) and click done. A new window with 6 displayed should show up, 3 for each axis of your data and MNI152T1 image.
+4. Inspect the image: are they already somewhat aligned? The centre for each image should roughly line up. If they do, you’re all set to move forward to [here](https://github.com/travisbthomp/mbmgroup-refs/wiki/Morphometry-using-Mindboggle-and-SPM#33-segmentation). If not, go to the next step. 
+5. Close down the display window, head back to the SPM12 Menu GUI and click Display. Choose one of the data images you want to realign. You will need to locate the anterior commissure, which is where we define 0,0,0, in MNI-152 space. Here is a reference image:
 
 ![](https://github.com/travisbthomp/mbmgroup-refs/blob/master/images/Anterior_Commissure.png)
 
@@ -50,8 +51,8 @@ It is not important you set it exactly, it only needs to be in the right area. O
 
 ### 3.3 Segmentation
 
-The next process we're going to do is segmentation of grey matter, white matter and CSF. To do this, click the 'Batch' button in the SPM12 Menu window (In the lower green panel). In the batch window, go to SPM -> Spatial -> Segment. Alternatively, click 'segment' on the SPM12 menu window. Though, it is good to know where things are in the batch interface. \
-For now, we just need to add the images we wish to be segmented. These are entered under Channel->Volumes. Select all the files to be segmented. \
+The next process we're going to do is segmentation of grey matter, white matter and CSF. To do this, click the 'Batch' button in the SPM12 Menu window (In the lower green panel). In the batch window, navigate to SPM -> Spatial -> Segment. Alternatively, click 'segment' on the SPM12 menu window. Though, it is good to know where things are in the batch interface. \
+For now, we just need to add the images we wish to be segmented. These are entered in the _Volumes_ field. Select all the files you wish to segment. \
 Next, you will see multiple fields for Tissues, with each _Tissue_ corresponding to a different feature of the brain MRI. The first and second _Tissue_ fields corresponds to grey matter and white matter respectively. In each of these, there should be a subfield called _Native Tissue_, set these two 'Native and Dartel Imported'. For the third _tissue_ field, corresponding to CSF, leave _Native Tissue_ set to 'Native Space'. The last three _tissue_ fields correspond to the skull, soft tissue around the skull and undefined space outside the brain; set the _Native Space_ field in these three options to 'None'. \ 
 We will leave the remaining fields to their default values. Click the green go arrow to start the segmentations.
 
