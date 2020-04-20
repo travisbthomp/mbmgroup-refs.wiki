@@ -115,11 +115,11 @@ SPM is a MATLAB toolbox and therefore requires MATLAB to run! To install MATLAB,
 
 To run SPM, you will need to download the SPM package, which can be found on the SPM [website](https://www.fil.ion.ucl.ac.uk/spm/software/spm12/). 
 
-Once this is done, you can run SPM by opening MATLAB and run the following on the command line: \
+Once this is done, you can run SPM by opening MATLAB and running the following on the command line: \
 `addpath('path/to/SPM)`\
 `savepath`
 
-From within Matlab: type `spm` in the command window and hit enter. The SPM GUI should launch if the installation has been successful. 
+On the Matlab command prompt type `spm` in the command window and hit enter. The SPM GUI should launch if the installation has been successful. 
 
 
 ## What comes next
