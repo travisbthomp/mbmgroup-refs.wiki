@@ -51,14 +51,14 @@ It is not important you set it exactly, it only needs to be in the right area. O
 
 ### 3.3 Segmentation
 
-The next process we're going to do is segmentation of grey matter, white matter and CSF. To do this, click the 'Batch' button in the SPM12 Menu window (In the lower green panel). In the batch window, navigate to SPM -> Spatial -> Segment. Alternatively, click 'segment' on the SPM12 menu window. Though, it is good to know where things are in the batch interface. \
+The next process we're going to do is segmentation of grey matter, white matter and CSF. To do this, click the 'Batch' button in the SPM12 Menu window (In the lower green panel). In the batch window, navigate to SPM -> Spatial -> Segment. Alternatively, click 'segment' on the SPM12 menu window. Though, it is good to know where things are in the batch interface.
 
-For now, we just need to add the images we wish to be segmented. These are entered in the _Volumes_ field. Select all the files you wish to segment. \
+For now, we just need to add the images we wish to be segmented. These are entered in the _Volumes_ field. Select all the files you wish to segment.
 
 Next, you will see multiple fields for Tissues, with each _Tissue_ corresponding to a different feature of the brain MRI.\
 The first and second _Tissue_ fields corresponds to grey matter and white matter respectively. In each of these, there should be a subfield called _Native Tissue_, set these two 'Native and Dartel Imported'.\
 For the third _tissue_ field, corresponding to CSF, leave _Native Tissue_ set to 'Native Space'.\
-The last three _tissue_ fields correspond to the skull, soft tissue around the skull and undefined space outside the brain; set the _Native Space_ field in these three options to 'None'.\ 
+The last three _tissue_ fields correspond to the skull, soft tissue around the skull and undefined space outside the brain; set the _Native Space_ field in these three options to 'None'.
 
 We will leave the remaining fields to their default values. Click the green go arrow to start the segmentations.
 
@@ -66,13 +66,13 @@ Before we exit the window, click File -> Save Batch and Script. This will save t
 
 ### 3.4 Spatial Normalisation using Dartel
 
-Using the spatial normalisation tool, Dartel, we will first create a template image and then define a transformation to standard MNI space. The template image is an averaged image of all of the images in your dataset that is used for the transformation. This allows uniqueness among images; i.e. if all images were individually transformed to standard space, their differences would disappear! Using a template gives a course-grained transformation that allows for comparisons between groups. 
+Using the spatial normalisation tool, Dartel, we will first create a template image and then define a transformation to standard MNI space. The template image is an averaged image of all of the images in your dataset that is used for the transformation. This maintains uniqueness among images; i.e. if all images were individually transformed to standard space, their differences would disappear! Using a template gives a course-grained transformation that allows for comparisons between groups. 
 
 #### Create Template
 
 To start, open the batch window. Remember, you can do this by clicking 'Batch' in the SPM12 Menu window. From here, find the following option: SPM -> Tools -> Dartel Tools -> Run Dartel (Create Template). The window that opens will have many options, but, for now, we just need to add the images. 
 
-Click 'Images'. You should see an option, 'New: Images', appear in the box below. Click this **twice**. We need to add two images per subject: a grey matter segmentation and white matter images. In your subject directories, these will be rc1*.nii and rc2*.nii respectively. Add all of the rc1*.nii images to the first _Images_ field and all of the rc2*.nii images to the second. The subject images should specified in the same order both _Images_ fields. 
+Click 'Images'. You should see an option, 'New: Images', appear in the upper-most grey box below. Click this **twice**. We need to add two images per subject: a grey matter segmentation and white matter images. In your subject directories, these will be rc1*.nii and rc2*.nii respectively. Add all of the rc1*.nii images to the first _Images_ field and all of the rc2*.nii images to the second. The subject images should specified in the same order both _Images_ fields. 
 
 We're going to leave the default settings in for now. So, once you've added the images, click the green run button. This might take a while to run. Save the batch and script, as we did with segment. 
 
