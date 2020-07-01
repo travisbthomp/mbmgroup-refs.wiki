@@ -29,7 +29,7 @@ This guide will take you through using the SPM’s graphical user interface (GUI
 ### 3.1 Start SPM
 To open the SPM GUI, start MATLAB and run `spm` from the command line. A windows will open that presents various analysis modalities in SPM. Click ‘PET/VBM’. MATLAB will now open the GUI for conducting VBM and it should look something like this: 
 
-![](https://github.com/travisbthomp/mbmgroup-refs/blob/master/images/SPM_start.png)
+![](https://github.com/travisbthomp/mbmgroup-refs/blob/wikidocs/images/SPM_start.png)
 
 
 The upper left panel is the SPM12 Menu window. Below it is a status window, showing the progress of operations. To the right is the graphics window, which will show any and all plots produced by SPM.
@@ -45,7 +45,7 @@ To do this:
 4. Inspect the image: are they already somewhat aligned? The centre for each image should roughly line up. If they do, you’re all set to move forward to [here](https://github.com/travisbthomp/mbmgroup-refs/wiki/Morphometry-using-Mindboggle-and-SPM#33-segmentation). If not, go to the next step. 
 5. Close down the display window, head back to the SPM12 Menu GUI and click Display. Choose one of the data images you want to realign. You will need to locate the anterior commissure, which is where we define 0,0,0, in MNI-152 space. Here is a reference image:
 
-![](https://github.com/travisbthomp/mbmgroup-refs/blob/master/images/Anterior_Commissure.png)
+![](https://github.com/travisbthomp/mbmgroup-refs/blob/wikidocs/images/Anterior_Commissure.png)
 
 It is not important you set it exactly, it only needs to be in the right area. Once you've got the cursor near the anterior commissure, click 'Set Origin' at the bottom left of the display window. This will set the mm coordinates of your cursor to 0,0,0. Select 'Reorient' button to the right and click 'Done' in the window that comes up. This will save your changes to the NIfTI image. Now the image is ready to be processed! 
 
