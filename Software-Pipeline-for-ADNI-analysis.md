@@ -10,7 +10,7 @@ This will clone the git repository into your current working directory.
 Switch to either master or development branch with 
 `git checkout <branch name>` 
 
-2. Set up a python virtual environment in the desired working directory. 
+2. Set up a python virtual environment in the desired working directory with 
 `python3 -m venv env` 
 and activate the environment 
 `source env/bin/activate` 
