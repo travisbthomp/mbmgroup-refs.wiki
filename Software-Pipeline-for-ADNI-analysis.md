@@ -18,3 +18,5 @@ and activate the environment
 3. To install the software package in this virtual environment, run the following command: 
 `pip install .` 
 
+
+This page will continue to be updated in the near future... 
