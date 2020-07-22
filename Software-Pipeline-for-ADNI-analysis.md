@@ -37,12 +37,32 @@ We recommend saving each set of data into an individual collection, which can be
 Once downloaded, you can use the script `ADNI_directory_organisation.py` to organise the files into a directory: 
 
 |-Target Directory \
-|--|-<Group> <Subject_1_ID> \
+|--|-<Group> <Subject 1 ID> \
 |--|--|<Subject 1 ID>.nii \
 |--. \
 |--. \
 |--. \
-|--|-<Group> <Subject_N_ID> \
-|--|--|<Subject 1 ID>.nii 
+|--|-<Group> <Subject 1 ID> \
+|--|--|<Subject N ID>.nii 
 
-This page will continue to be updated in the near future... 
+You will need to specify an existing directory for ADNI data, target directory and the .csv file. We recommend keeping each respective .csv file within their corresponding directory as these will be used later for SPM processing. 
+
+## SPM processing 
+
+SPM processing has been semi-automated using the SPM batch interface. The scripts for these can be found in [Main/spm_scripts/](https://github.com/travisbthomp/mbmgroup-refs/tree/Development/Main/spm_scripts). 
+
+The outline for the order in which the scripts should be used is as follows: 
+
+SMRI: 
+1. spm_smri_preproc1
+2. spm_smri_preproc2
+3. spm_smri_preproc3
+
+PET: 
+4. spm_pet_preprocessing
+5. spm_pet_preprocessing_step2
+
+Connectome: 
+6. parcellation_analysis
+
+The first section of each script will need to be edited by the user and details can be found inside the scripts. 
