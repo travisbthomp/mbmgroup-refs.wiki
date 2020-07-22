@@ -54,15 +54,15 @@ SPM processing has been semi-automated using the SPM batch interface. The script
 The outline for the order in which the scripts should be used is as follows: 
 
 SMRI: 
-1. spm_smri_preproc1 \
-2. spm_smri_preproc2 \
-3. spm_smri_preproc3 \
+1. spm_smri_preproc1 
+2. spm_smri_preproc2 
+3. spm_smri_preproc3 
 
-PET: 
+PET: \
 4. spa_pet_preprocessing \
-5. spm_pet_preprocessing_step_2 \
+5. spm_pet_preprocessing_step_2 
 
 Connectome: \
-6. parcellation_analysis \
+6. parcellation_analysis 
 
 The first section of each script will need to be edited by the user and details can be found inside the scripts. 
