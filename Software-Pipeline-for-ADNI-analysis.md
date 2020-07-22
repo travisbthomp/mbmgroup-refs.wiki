@@ -37,12 +37,12 @@ We recommend saving each set of data into an individual collection, which can be
 Once downloaded, you can use the script `ADNI_directory_organisation.py` to organise the files into a directory: 
 
 |-Target Directory \
-|--|-<Group>_<Subject_1_ID> \
-|--|--|<Subject_1_ID>.nii <br>
+|--|-<Group> <Subject_1_ID> \
+|--|--|<Subject 1 ID>.nii \
 |--. \
 |--. \
 |--. \
-|--|-<Group>_<Subject_N_ID> \
-|--|--|<Subject_N_ID>.nii 
+|--|-<Group> <Subject_N_ID> \
+|--|--|<Subject 1 ID>.nii 
 
 This page will continue to be updated in the near future... 
