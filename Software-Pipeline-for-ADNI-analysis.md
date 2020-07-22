@@ -38,7 +38,7 @@ Once downloaded, you can use the script `ADNI_directory_organisation.py` to orga
 
 |-Target Directory \
 |--|-<Group>_<Subject_1_ID> \
-|--|--|<Subject_1_ID>.nii \
+|--|--|<Subject_1_ID>.nii <br>
 |--. \
 |--. \
 |--. \
